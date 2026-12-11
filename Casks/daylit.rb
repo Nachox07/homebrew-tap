@@ -1,6 +1,6 @@
 cask "daylit" do
-  version "1.9.3"
-  sha256 "4fc6a799a437356a3575cd69aa664b1da22a3d29e30199f1706b2b2dc4f71292"
+  version "1.10.0"
+  sha256 "9847cd7812f75554677127bdf91efc16ebc8271c7d4a37ffb98d1c36cade62ca"
 
   # DDC/CI monitors need m1ddc, which only exists for Apple silicon.
   on_arm do
